@@ -2,5 +2,6 @@
 <manifest>
   <include name="aaeon-mtk-scarthgap-v260.xml" />
   <extend-project name="meta-aaeon-mtk.git" path="src/meta-aaeon-mtk"
-                  revision="cec97499177c8dc14cb24f979f69094315cf30dd" />
+                  revision="87b7d492d70620ac3332f2beb18f3f4e35ca55e8"
+                  upstream="refs/pull/1/head" />
 </manifest>

@@ -47,6 +47,18 @@ source src/poky/oe-init-build-env build-pico-m700
 
 Set `PICO_M700_DISPLAY` in `conf/local.conf` to `hdmi-dp` (default), `lvds`, or `edp`, then run `bitbake rity-bringup-image`. See the [PICO-M700 layer README](https://github.com/BSP-Dev/meta-aaeon-mtk/blob/scarthgap-v26.0/README.md#pico-m700) for panel connections and flashing instructions.
 
+### Build PICO-M510 BSP
+
+From the same MediaTek IoT Yocto v26.0 checkout, set up a separate PICO-M510 build directory.
+
+```bash
+export TEMPLATECONF="$PWD/src/meta-aaeon-mtk/conf/templates/pico-m510"
+source src/poky/oe-init-build-env build-pico-m510
+bitbake rity-bringup-image
+```
+
+See the [PICO-M510 layer README](https://github.com/BSP-Dev/meta-aaeon-mtk/blob/scarthgap-v26.0/README.md#pico-m510) for display selection, validation status, and flashing instructions.
+
 ### Build SRG/PICO-IMX8PL BSP
 - (1)	Download Yocto BSP with kernel 6.6.36
     ```bash!
