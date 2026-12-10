@@ -1,5 +1,5 @@
-# AAEON NXP Manifest README
-- This repo is dedicated to the NXP IMX-based modules. Here you can find the Yocto BSP recipes for AAEON.
+# AAEON Scarthgap Manifest README
+- This branch provides manifests for AAEON Yocto BSPs based on NXP i.MX and MediaTek Genio.
 - You can follow the same steps to build your own customized BSP based on your interests.
 - For example, for i.MX Linux BSP releases based on Yocto Project `Kirkstone`, the branch is `kirkstone`
 ## Install the `repo` utility:
@@ -32,6 +32,32 @@ repo sync
 | uCOM-IMX93  |       |
 | SRG-IMX8PL  | 2G/4G |
 | PICO-IMX8PL | 2G/4G |
+| PICO-M700   | 8G    |
+
+### Build PICO-M700 BSP
+
+Download the MediaTek IoT Yocto v26.0 BSP and set up the PICO-M700 build directory.
+
+```bash
+repo init -u https://github.com/BSP-Dev/aaeon-manifest.git -b scarthgap -m aaeon-mtk-scarthgap-v260-pico-m700.xml
+repo sync
+export TEMPLATECONF="$PWD/src/meta-aaeon-mtk/conf/templates/pico-m700"
+source src/poky/oe-init-build-env build-pico-m700
+```
+
+Set `PICO_M700_DISPLAY` in `conf/local.conf` to `hdmi-dp` (default), `lvds`, or `edp`, then run `bitbake rity-bringup-image`. See the [PICO-M700 layer README](https://github.com/BSP-Dev/meta-aaeon-mtk/blob/scarthgap-v26.0/README.md#pico-m700) for panel connections and flashing instructions.
+
+### Build PICO-M510 BSP
+
+From the same MediaTek IoT Yocto v26.0 checkout, set up a separate PICO-M510 build directory.
+
+```bash
+export TEMPLATECONF="$PWD/src/meta-aaeon-mtk/conf/templates/pico-m510"
+source src/poky/oe-init-build-env build-pico-m510
+bitbake rity-bringup-image
+```
+
+See the [PICO-M510 layer README](https://github.com/BSP-Dev/meta-aaeon-mtk/blob/scarthgap-v26.0/README.md#pico-m510) for display selection, validation status, and flashing instructions.
 
 ### Build SRG/PICO-IMX8PL BSP
 - (1)	Download Yocto BSP with kernel 6.6.36
