@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <include name="aaeon-mtk-scarthgap-v260.xml" />
+  <extend-project name="meta-aaeon-mtk.git" path="src/meta-aaeon-mtk"
+                  revision="cec97499177c8dc14cb24f979f69094315cf30dd" />
+</manifest>
