@@ -27,5 +27,5 @@
 	<project name="meta-lts-mixins.git" path="src/meta-lts-mixins" remote="yocto" revision="96deb45139df027473faf0938fe006d33c45c375" />
 	<project name="meta-browser.git" path="src/meta-browser" remote="collabora" revision="f50e7319de63d6c36810cfbfac417e18233d430e" />
 	<project name="meta-asix" path="src/meta-asix" remote="asix" revision="d2551230c1fc4a0bebd2d2f0b5e3e9a0aee678e2" />
-  	<project name="meta-aaeon-mtk.git" path="src/meta-aaeon-mtk" remote="meta-aaeon-mtk" revision="6066df7458adab3bfe69616374bd6922a3213c81" dest-branch="scarthgap-v26.0"/>
+	<project name="meta-aaeon-mtk.git" path="src/meta-aaeon-mtk" remote="meta-aaeon-mtk" revision="8ab9d0541cfb402632d7dad9e4d5f3f67432b2d3" upstream="refs/heads/scarthgap-v26.0" dest-branch="scarthgap-v26.0"/>
 </manifest>

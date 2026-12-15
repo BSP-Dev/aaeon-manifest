@@ -32,14 +32,15 @@ repo sync
 | uCOM-IMX93  |       |
 | SRG-IMX8PL  | 2G/4G |
 | PICO-IMX8PL | 2G/4G |
+| PICO-M510   | 8G    |
 | PICO-M700   | 8G    |
 
 ### Build PICO-M700 BSP
 
-Download the MediaTek IoT Yocto v26.0 BSP and set up the PICO-M700 build directory.
+Use the shared MediaTek IoT Yocto v26.0 manifest for uCOM-M510, uCOM-M700, PICO-M510, and PICO-M700. Select the PICO-M700 build template after syncing.
 
 ```bash
-repo init -u https://github.com/BSP-Dev/aaeon-manifest.git -b scarthgap -m aaeon-mtk-scarthgap-v260-pico-m700.xml
+repo init -u https://github.com/BSP-Dev/aaeon-manifest.git -b scarthgap -m aaeon-mtk-scarthgap-v260.xml
 repo sync
 export TEMPLATECONF="$PWD/src/meta-aaeon-mtk/conf/templates/pico-m700"
 source src/poky/oe-init-build-env build-pico-m700
