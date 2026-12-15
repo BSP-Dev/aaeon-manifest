@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- @model: [uCOM-M510, uCOM-M700, PICO-M510, PICO-M700] -->
 <manifest>
 	<remote name="rity" fetch="https://gitlab.com/mediatek/aiot/rity" />
 	<remote name="yocto" fetch="https://git.yoctoproject.org" />
